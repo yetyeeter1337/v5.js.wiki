@@ -1,4 +1,4 @@
-Welcome to the v5.js wiki!
+sorry I don't have much here atm :P
 
 PRO TIP: if something isn't working, it might be because it's update function isn't running, timers and buttons will update every frame automatically since I registered them, but some other classes don't have that
 
